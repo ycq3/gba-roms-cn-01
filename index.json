@@ -2,9 +2,159 @@
  "part": 1,
  "repo": "gba-roms-cn-01",
  "totalParts": 8,
- "count": 120,
- "totalBytes": 914817135,
+ "count": 135,
+ "totalBytes": 1006849561,
  "games": [
+  {
+   "id": "golden_sun",
+   "title": "黄金太阳",
+   "file": "golden_sun.zip",
+   "sortOrder": 5,
+   "sha256": "80fad181aedd2085ff7965312b40a1ffd3b2b5f08251ad015c4a99f86c132423",
+   "size": 9256960,
+   "zipSize": 7441006,
+   "coverUrl": ""
+  },
+  {
+   "id": "pokemon-sword-shield",
+   "title": "宝可梦 剑/盾",
+   "file": "pokemon-sword-shield.zip",
+   "sortOrder": 25,
+   "sha256": "264ab5471c021916582ee323c1d40dd2afbe98f889deceb0f6d156d668923c05",
+   "size": 33554432,
+   "zipSize": 9615449,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-132626-66be8d172c03.jpg"
+  },
+  {
+   "id": "super-robot-taisen-r",
+   "title": "超级机器人大战R",
+   "file": "super-robot-taisen-r.zip",
+   "sortOrder": 34,
+   "sha256": "bcd1c66d58880aecd7d89ec81fc9a52e5bffd226dca9a06f7bfb5286ae8b40e2",
+   "size": 9034688,
+   "zipSize": 5326691,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111257-16cacc69a2bc.jpg"
+  },
+  {
+   "id": "super-robot-wars-original-generation",
+   "title": "超级机器人大战OG",
+   "file": "super-robot-wars-original-generation.zip",
+   "sortOrder": 35,
+   "sha256": "ed6bbb8ca2804a83f2c7ab7294e1ad6d44a077c213407c4124809e6996a31de0",
+   "size": 9515808,
+   "zipSize": 4675880,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111315-bd614758534f.jpg"
+  },
+  {
+   "id": "yu-gi-oh-worldwide-edition",
+   "title": "游戏王：国际版 命运决斗阶梯",
+   "file": "yu-gi-oh-worldwide-edition.zip",
+   "sortOrder": 39,
+   "sha256": "7b2bdc5048ca2e4f24e4ad0700d5203b8b3fa15b912a68f47af188c46e5e8868",
+   "size": 18951456,
+   "zipSize": 6046881,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111647-cb00b292782b.jpg"
+  },
+  {
+   "id": "riviera-the-promised-land",
+   "title": "利维艾拉：约束之地",
+   "file": "riviera-the-promised-land.zip",
+   "sortOrder": 105,
+   "sha256": "eae26a2ba01ade9e464f1f286d005e36a7df8889eb5564c6b190bb643a359251",
+   "size": 33554432,
+   "zipSize": 11899690,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-115229-fa1e4fc7f9fd.jpg"
+  },
+  {
+   "id": "pokemon-quetzal",
+   "title": "宝可梦 魁札尔",
+   "file": "pokemon-quetzal.zip",
+   "sortOrder": 120,
+   "sha256": "10e282c7e1b0729615d418e35ed18b015e4ab8dccff3cb5a553f4a314ab688c7",
+   "size": 33554432,
+   "zipSize": 14673137,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-120035-cb17541fcfde.jpg"
+  },
+  {
+   "id": "i-am-an-air-traffic-controller",
+   "title": "我是航空管制员",
+   "file": "i-am-an-air-traffic-controller.zip",
+   "sortOrder": 140,
+   "sha256": "948e9e4e4a5927e4cc1ef7682b6f827a4dda2e94c70fb727077e537f89d6cd4f",
+   "size": 8388608,
+   "zipSize": 4336709,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-121437-be12525ab200.jpg"
+  },
+  {
+   "id": "007-everything-or-nothing",
+   "title": "007：谁与争锋",
+   "file": "007-everything-or-nothing.zip",
+   "sortOrder": 164,
+   "sha256": "45d0003d5612d4f0a4b57adcf7ddbe6bb10c1e7f7c01f02472967fc690cf6676",
+   "size": 8388608,
+   "zipSize": 5799326,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-104014-a50cefc536b6.webp"
+  },
+  {
+   "id": "kuru-kuru-kururin",
+   "title": "咕噜咕噜转棒",
+   "file": "kuru-kuru-kururin.zip",
+   "sortOrder": 168,
+   "sha256": "0d06ca78f8fd983010a48bc2123bc3417cd0912748e5bc0e08aafa7f509edbae",
+   "size": 4194304,
+   "zipSize": 1847115,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-104059-0f8c04db5fec.webp"
+  },
+  {
+   "id": "mega-man-battle-network",
+   "title": "洛克人EXE",
+   "file": "mega-man-battle-network.zip",
+   "sortOrder": 184,
+   "sha256": "87bc7257f2f9ed0acc9f4874177e474e3d339d1e23a0b621d2d8edd73c1a09ed",
+   "size": 8388608,
+   "zipSize": 3400268,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105913-1279f5989f0d.jpg"
+  },
+  {
+   "id": "mega-man-battle-network-5-team-protoman",
+   "title": "洛克人EXE 5：Team ProtoMan",
+   "file": "mega-man-battle-network-5-team-protoman.zip",
+   "sortOrder": 187,
+   "sha256": "b35f5890f54784c9d90a896dc5ac4831d43acc9f94e8c42816742fcfa6b41a7b",
+   "size": 8388608,
+   "zipSize": 4137199,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110015-2327846cdb5f.webp"
+  },
+  {
+   "id": "2-games-in-1-sonic-advance-sonic-battle",
+   "title": "索尼克二合一：索尼克进化 + 索尼克格斗",
+   "file": "2-games-in-1-sonic-advance-sonic-battle.zip",
+   "sortOrder": 195,
+   "sha256": "722668237af632f8191019f3b910e0165f103afeaa00de4f6a6f52ab7f1a3ca3",
+   "size": 33554432,
+   "zipSize": 8663803,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110631-7203560f2446.webp"
+  },
+  {
+   "id": "super-mario-world-super-mario-advance-2",
+   "title": "超级马里奥精选2：超级马里奥世界",
+   "file": "super-mario-world-super-mario-advance-2.zip",
+   "sortOrder": 200,
+   "sha256": "63d9fff04c635990a5c205a99ea64bfa698aa5cb9ec1333360063bbee949a4f3",
+   "size": 4194304,
+   "zipSize": 1568580,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111000-1af356967c98.webp"
+  },
+  {
+   "id": "super-mario-advance-3-yoshis-island",
+   "title": "超级马里奥精选3：耀西岛",
+   "file": "super-mario-advance-3-yoshis-island.zip",
+   "sortOrder": 201,
+   "sha256": "a8bb331a6f0ff7af4387df9ac8566ae395863c2f79a5a597528a64c8bff57941",
+   "size": 4194304,
+   "zipSize": 2600692,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111010-57b1de328651.webp"
+  },
   {
    "id": "jue-dou-ao-te-man-ying-xiong",
    "title": "决斗 奥特曼英雄（汉化版）",
